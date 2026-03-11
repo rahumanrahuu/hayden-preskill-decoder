@@ -1,0 +1,97 @@
+{
+  "experiment": "Hayden\u2013Preskill Thought Experiment (Multi-Decoder)",
+  "reference": "Hayden & Preskill (2007), JHEP 09, 120. arXiv:0708.4025",
+  "parameters": {
+    "n_msg": 2,
+    "n_interior": 3,
+    "n_bob_ref": 3,
+    "n_total": 8,
+    "hilbert_dim": 256,
+    "pre_scramble_layers": 4,
+    "hp_scramble_layers": 6,
+    "seed": 42
+  },
+  "decoding_results": {
+    "petz_fidelity_max": 1.0,
+    "scramble_inverse_fidelity_max": 0.26525851822086005,
+    "signal_reconstruction_fidelity_max": 0.5892401758040436,
+    "best_decoder": "petz",
+    "recovery_step": 3,
+    "recovery_fidelity": 1.0,
+    "success": true,
+    "petz_recovery_step": 3,
+    "inv_recovery_step": null,
+    "svd_recovery_step": null
+  },
+  "hp_theorem": {
+    "predicted_new_qubits": 2,
+    "actual_recovery_step": 3,
+    "verified": true
+  },
+  "entropy_series": {
+    "emit_steps": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "S_message": [
+      1.9795,
+      1.9795,
+      1.9795,
+      1.9795
+    ],
+    "S_interior": [
+      2.8308,
+      1.9713,
+      0.9892,
+      -0.0
+    ],
+    "S_bob": [
+      3.0,
+      3.4291,
+      2.8751,
+      1.9795
+    ],
+    "MI_msg_bob": [
+      2.1487,
+      3.4374,
+      3.8655,
+      3.9591
+    ],
+    "fidelity_petz": [
+      0.3632,
+      0.4309,
+      0.6216,
+      1.0
+    ],
+    "fidelity_inv": [
+      0.2653,
+      0.2592,
+      0.2517,
+      0.2599
+    ],
+    "fidelity_svd": [
+      0.5892,
+      0.5892,
+      0.5892,
+      0.5892
+    ],
+    "fidelity_best": [
+      0.5892,
+      0.5892,
+      0.6216,
+      1.0
+    ]
+  },
+  "output_files": {
+    "page_curve": "results/images/hayden_preskill_page_curve.png",
+    "decoder_fidelity": "results/images/decoder_fidelity.png",
+    "entropy_balance": "results/images/entropy_balance.png",
+    "radiation_information": "results/images/radiation_information.png",
+    "information_flow": "results/images/information_flow.png",
+    "radiation_correlation": "results/images/radiation_correlation_matrix.png",
+    "results_json": "results/hayden_preskill_results.json"
+  },
+  "elapsed_seconds": 0.038
+}
